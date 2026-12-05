@@ -1,166 +1,184 @@
-<!-- ANIMATED HEADER --><div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:7F00FF,50:3F5BFF,100:00C6FF&text=REDMI%20K20%20PRO&fontColor=ffffff&fontSize=48&fontAlignY=40&desc=ULTIMATE%20ANDROID%20CUSTOMIZATION%20HUB&descAlignY=60&animation=fadeIn" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00C6FF&center=true&vCenter=true&width=650&lines=Custom+ROMs+%7C+Stock+Firmware+%7C+Recovery;Bootloader+%7C+Root+%7C+Android+Development;Explore.+Customize.+Experiment.+Build." /><br/><img src="https://img.shields.io/badge/DEVICE-REDMI%20K20%20PRO-7F00FF?style=for-the-badge&logo=xiaomi&logoColor=white" />
+<!-- ===================================================== --><!--                  ANIMATED HERO HEADER                --><!-- ===================================================== --><div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:6A00F5,35:3F5BFF,70:00B4D8,100:00E5FF&text=REDMI%20K20%20PRO&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=THE%20ULTIMATE%20ANDROID%20CUSTOMIZATION%20HUB&descSize=15&descAlignY=60&animation=fadeIn" width="100%" /><br/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=800&color=00C6FF&center=true&vCenter=true&width=750&lines=Welcome+to+Redmi+K20+Pro+ROM+Hub;Custom+ROMs+%7C+Recovery+%7C+Firmware;Bootloader+Unlock+%7C+Root+%7C+ADB;Explore.+Customize.+Experiment.+Build." /><br/><br/>
+
+<img src="https://img.shields.io/badge/DEVICE-REDMI%20K20%20PRO-7F00FF?style=for-the-badge&logo=xiaomi&logoColor=white" />
 <img src="https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/PROJECT-COMMUNITY%20HUB-00C6FF?style=for-the-badge&logo=github&logoColor=white" /><br/><br/>
+<img src="https://img.shields.io/badge/PROJECT-OPEN%20SOURCE-00C6FF?style=for-the-badge&logo=github&logoColor=white" /><br/><img src="https://img.shields.io/badge/CUSTOM%20ROM-READY-3F5BFF?style=flat-square" />
+<img src="https://img.shields.io/badge/ROOT-RESOURCES-00A884?style=flat-square" />
+<img src="https://img.shields.io/badge/COMMUNITY-DRIVEN-FF4B8B?style=flat-square" /><br/><br/>
 
-📚 Explore Documentation
+One Device. Endless Possibilities.
 
-Everything you need to understand, customize, and maintain your Redmi K20 Pro.
-
-Guide| Description
-📱 "Device Information" (docs/DEVICE-INFO.md)| Specifications, codename and device details
-🔓 "Bootloader Unlock" (docs/BOOTLOADER-UNLOCK.md)| Bootloader unlocking guide
-📦 "Stock ROM Guide" (docs/STOCK-ROM.md)| Stock firmware information and restoration
-🚀 "Custom ROMs" (docs/CUSTOM-ROMS.md)| Custom ROM options and installation resources
-🛠️ "Recovery Guide" (docs/RECOVERY-GUIDE.md)| Recovery tools and usage
-🧩 "Root Guide" (docs/ROOT-GUIDE.md)| Magisk, KernelSU and root resources
-💻 "ADB & Fastboot" (docs/ADB-FASTBOOT-GUIDE.md)| Essential commands and tools
-🧯 "Troubleshooting" (docs/TROUBLESHOOTING.md)| Common issues and possible solutions
-
-«⚠️ Important: Always verify device codename, firmware region, ROM compatibility and maintainer instructions before flashing anything.»
-
----
-
-🎯 Project Goal
-
-Redmi K20 Pro ROM Hub aims to make Android customization easier by bringing device information, guides, tools and troubleshooting resources together in one place.
-
-Learn. Unlock. Customize. Contribute.A COMPLETE KNOWLEDGE BASE FOR THE REDMI K20 PRO COMMUNITY
-
-"Explore Guides" (#-explore-the-hub) · "ROM Directory" (#-custom-rom-universe) · "Resources" (#-quick-resources)
+"Explore Guides" (#-documentation-hub) · "ROM Directory" (#-custom-rom-universe) · "Resources" (#-quick-resources) · "Contribute" (#-contributing)
 
 </div>---
 
-<img src="https://img.shields.io/badge/01-ABOUT%20THE%20PROJECT-7F00FF?style=for-the-badge" />
+🌌 About The Project
 
-Welcome to Redmi K20 Pro ROM Hub, an independent community-driven documentation project dedicated to Android customization, firmware development and device restoration.
+Welcome to Redmi K20 Pro ROM Hub — an independent, community-driven Android customization and development documentation project.
 
-This project brings together essential resources for beginners, developers and Android enthusiasts.
+This repository is designed to bring essential information, technical guides, firmware resources, recovery tutorials and troubleshooting knowledge together in one organized place.
 
-From your first bootloader unlock to advanced custom ROM experiments, this hub aims to make the entire journey easier to explore.
+Whether you are unlocking your bootloader for the first time, installing a custom ROM, experimenting with root access or restoring your device, this hub aims to make your journey easier.
 
-«One device. Endless possibilities.»
+🎯 Our Mission
+
+- 📚 Build a centralized Android knowledge base.
+- 🚀 Explore custom ROM development and releases.
+- 🛠️ Provide structured technical documentation.
+- 🔓 Make bootloader and root concepts easier to understand.
+- ♻️ Help users understand recovery and restoration.
+- 🌍 Encourage responsible community contributions.
 
 ---
 
-<img src="https://img.shields.io/badge/02-EXPLORE%20THE%20HUB-3F5BFF?style=for-the-badge" />
+📚 Documentation Hub
 
-<div align="center">🚀 CATEGORY| 📚 WHAT YOU WILL FIND
-🔓 Bootloader| Unlocking, Mi Account, OEM settings
-📦 Stock Firmware| Recovery ROM, Fastboot ROM, restoration
-🛠️ Custom Recovery| TWRP, OrangeFox and recovery setup
-⚡ Custom ROMs| ROM projects, Android versions, releases
-📲 Installation| Clean flash, dirty flash, GApps, firmware
-🛡️ Root Access| Magisk, KernelSU and boot images
-🔧 Troubleshooting| Bootloops, Error 7, encryption, recovery
-♻️ Unbrick & Restore| Fastboot recovery and stock restoration
-📥 Downloads| ROMs, firmware, drivers and tools
+<div align="center">Everything You Need In One Place
+
+</div>Documentation| Description
+📱 "Device Information" (docs/DEVICE-INFO.md)| Specifications, device identity and compatibility
+🔓 "Bootloader Unlock" (docs/BOOTLOADER-UNLOCK.md)| Bootloader unlocking concepts and preparation
+📦 "Stock ROM Guide" (docs/STOCK-ROM.md)| Stock firmware and restoration information
+🚀 "Custom ROM Guide" (docs/CUSTOM-ROMS.md)| Custom ROM projects and installation resources
+🛠️ "Recovery Guide" (docs/RECOVERY-GUIDE.md)| TWRP, OrangeFox and recovery information
+🧩 "Root Guide" (docs/ROOT-GUIDE.md)| Magisk, KernelSU and root concepts
+💻 "ADB & Fastboot Guide" (docs/ADB-FASTBOOT-GUIDE.md)| Essential Android debugging tools and commands
+🧯 "Troubleshooting" (docs/TROUBLESHOOTING.md)| Common problems and troubleshooting resources
+
+«Documentation links require their corresponding files to be present in the repository.»
+
+---
+
+📱 Device Information
+
+<div align="center"><img src="https://img.shields.io/badge/XIAOMI-REDMI%20K20%20PRO-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" /></div>Specification| Details
+Manufacturer| Xiaomi
+Device| Redmi K20 Pro
+Custom ROM Codename| "raphael"
+Stock Firmware Identifier| "raphaelin" may appear in firmware listings
+Platform| Android
+Device Category| Smartphone
+
+⚠️ Device Compatibility
+
+Redmi K20 Pro and Redmi K20 are different devices.
+
+- Redmi K20 Pro: "raphael" in custom ROM communities.
+- Redmi K20: "davinci".
+
+Never flash files intended for "davinci" on a Redmi K20 Pro. Always verify the exact device variant, firmware and maintainer instructions.
+
+---
+
+🚀 Custom ROM Universe
+
+Discover Android customization projects and ROM development resources associated with the Redmi K20 Pro community.
+
+<div align="center"><img src="https://img.shields.io/badge/Evolution%20X-CUSTOM%20ROM-7F00FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/crDroid-ANDROID-00A884?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LineageOS-AOSP-3F5BFF?style=for-the-badge" /><img src="https://img.shields.io/badge/BlissROMs-CUSTOM%20ROM-FF6900?style=for-the-badge" />
+<img src="https://img.shields.io/badge/VoltageOS-ANDROID-00C6FF?style=for-the-badge" /></div>What The ROM Directory Aims To Include
+
+- Android version and build information.
+- Official project and maintainer links.
+- Available downloads and release sources.
+- Installation and firmware requirements.
+- Recovery compatibility.
+- Development and support status.
+
+Note: These are project references, not a guarantee of currently maintained builds for this device. Verify availability and compatibility before downloading.
+
+---
+
+🧰 Quick Resources
+
+Resource| Link
+🔓 Xiaomi Bootloader Unlock| "Official Xiaomi Unlock" (https://en.miui.com/unlock/download_en.html)
+🌐 Xiaomi Community| "Xiaomi Community" (https://new.c.mi.com/global/post/101089)
+📦 Firmware Reference| "Firmware Index" (https://droidforge.net/xiaomi/redmi-k20-pro-raphaelin?lang=en)
+🚀 ROM Directory| "UnROM" (https://unrom.com/devices/xiaomi/raphael)
+🔍 ROM Information| "TheCustomROM" (https://thecustomrom.com/guides/best-custom-roms-mi-9t-pro)
+
+Third-party indexes are research starting points. Prefer original maintainer sources for actual downloads.
+
+---
+
+⚡ Android Customization Topics
+
+<div align="center">Category| Topics
+🔓 Bootloader| Unlocking, OEM settings, device preparation
+📦 Firmware| Stock ROM, firmware packages, restoration
+🛠️ Recovery| TWRP, OrangeFox, recovery tools
+🚀 Custom ROMs| AOSP, Android versions, ROM releases
+🛡️ Root| Magisk, KernelSU, boot images
+💻 Development| ADB, Fastboot, debugging
+🔧 Troubleshooting| Bootloops, recovery errors, connectivity
+♻️ Restoration| Stock firmware and device recovery
 
 </div>---
 
-<img src="https://img.shields.io/badge/03-DEVICE%20INFORMATION-00A884?style=for-the-badge" />
+🛡️ Safety First
 
-<div align="center"><img src="https://img.shields.io/badge/XIAOMI-REDMI%20K20%20PRO-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" /></div>- Manufacturer: Xiaomi
-- Device: Redmi K20 Pro
-- Custom ROM codename: "raphael"
-- Stock firmware identifier: "raphaelin" may appear in firmware listings
-- Operating System: Android
+Android customization provides flexibility, but flashing and modifying system software carries risks.
 
-<details>
-<summary><b>⚠️ IMPORTANT DEVICE COMPATIBILITY WARNING</b></summary>Redmi K20 Pro is NOT the same device as Redmi K20.
+Before making changes:
 
-- Redmi K20 Pro: "raphael" in custom ROM communities
-- Redmi K20: "davinci"
-
-Never flash Redmi K20 ("davinci") files on a Redmi K20 Pro. Verify your exact model, variant and maintainer instructions before flashing.
-
-</details>---
-
-<img src="https://img.shields.io/badge/04-CUSTOM%20ROM%20UNIVERSE-FF4B8B?style=for-the-badge" />
-
-Explore Android ROM projects associated with the Redmi K20 Pro community.
-
-<div align="center"><img src="https://img.shields.io/badge/Evolution%20X-CUSTOM%20ROM-7F00FF?style=flat-square" />
-<img src="https://img.shields.io/badge/crDroid-ANDROID-00A884?style=flat-square" />
-<img src="https://img.shields.io/badge/BlissROMs-AOSP-FF6900?style=flat-square" />
-<img src="https://img.shields.io/badge/VoltageOS-CUSTOM%20ROM-3F5BFF?style=flat-square" />
-<img src="https://img.shields.io/badge/Infinity%20X-ANDROID-FF4B8B?style=flat-square" />
-<img src="https://img.shields.io/badge/Lunaris%20AOSP-CUSTOM%20ROM-00C6FF?style=flat-square" /></div>The ROM directory will include:
-
-- Android version and release information
-- Official maintainer and project links
-- Download sources
-- Installation instructions
-- Firmware and recovery requirements
-- Development and support status
-
-«ROM availability changes over time. Always verify the latest release with its original maintainer.»
-
----
-
-<img src="https://img.shields.io/badge/05-QUICK%20RESOURCES-00C6FF?style=for-the-badge" />
-
-RESOURCE| LINK
-🔓 Xiaomi Bootloader Unlock| "Official Website" (https://en.miui.com/unlock/download_en.html)
-📦 Xiaomi ROM Resources| "Xiaomi Community" (https://new.c.mi.com/global/post/101089)
-📱 Firmware Reference| "Firmware Index" (https://droidforge.net/xiaomi/redmi-k20-pro-raphaelin?lang=en)
-⚡ Custom ROM Directory| "ROM Index" (https://unrom.com/devices/xiaomi/raphael)
-🔍 ROM Overview| "TheCustomROM" (https://thecustomrom.com/guides/best-custom-roms-mi-9t-pro)
-
-These are starting points for research. Third-party indexes and mirrors are not automatically official download sources.
-
----
-
-<img src="https://img.shields.io/badge/06-SAFETY%20FIRST-FF3B30?style=for-the-badge" />
-
-<div align="center"><img src="https://img.shields.io/badge/⚠️%20FLASH%20RESPONSIBLY-IMPORTANT-FF3B30?style=for-the-badge" /></div>Before modifying your device:
-
-- Back up all important data.
-- Verify device codename and variant.
+- Back up all important personal data.
+- Verify your exact device codename and variant.
 - Check firmware and recovery compatibility.
-- Read the complete ROM installation instructions.
-- Verify downloads and checksums when available.
-- Prefer original maintainer download sources.
-- Keep a suitable restoration method available.
+- Read the complete maintainer installation instructions.
+- Verify downloaded files and checksums when available.
+- Understand the restoration procedure before flashing.
+- Never use files from an unrelated device.
 
-Flashing carries risks. Incorrect files or procedures can cause data loss, bootloops or device failure. No method is completely risk-free.
+Important: Incorrect firmware, incompatible partitions or improper flashing procedures can cause data loss, bootloops or device failure.
 
----
-
-<img src="https://img.shields.io/badge/07-PROJECT%20MISSION-7F00FF?style=for-the-badge" />
-
-Our vision is to create a structured, reliable and beginner-friendly Android knowledge base.
-
-What we want to achieve:
-
-- 📚 Centralized Android documentation
-- 🚀 Custom ROM discovery and tracking
-- 🔧 Easy-to-follow technical tutorials
-- 🛡️ Responsible rooting and customization
-- ♻️ Device recovery and restoration resources
-- 🌍 Community knowledge sharing
+No guide can guarantee a risk-free flashing experience.
 
 ---
 
-<img src="https://img.shields.io/badge/08-CONTRIBUTIONS-00A884?style=for-the-badge" />
+🤝 Contributing
 
-Have a new ROM release, updated download link, useful tutorial or technical correction?
+Have something useful to share?
 
-Contributions are welcome!
+Contributions are welcome from Android enthusiasts, developers and community members.
 
-Please provide reliable sources, exact device information and relevant release details.
+You can help by:
+
+- Adding verified ROM information.
+- Updating outdated documentation.
+- Reporting broken links.
+- Improving installation guides.
+- Sharing troubleshooting solutions.
+- Fixing technical inaccuracies.
+- Improving the repository structure.
+
+Please include reliable sources and exact device compatibility information in your contributions.
 
 ---
 
-<img src="https://img.shields.io/badge/09-DISCLAIMER-FF6900?style=for-the-badge" />
+📌 Project Disclaimer
 
-This is an independent community project. It is not affiliated with or officially supported by Xiaomi, Redmi or any custom ROM development team.
+Redmi K20 Pro ROM Hub is an independent community documentation project.
 
-All trademarks and software names belong to their respective owners.
+It is not affiliated with, endorsed by or officially supported by Xiaomi, Redmi, Google or any custom ROM development team.
+
+All trademarks, logos, software names and project names belong to their respective owners.
+
+Users are responsible for understanding the risks associated with modifying their devices.
 
 ---
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:3F5BFF,100:00C6FF&height=120&section=footer" width="100%" />⚡ EXPLORE. CUSTOMIZE. EXPERIMENT. BUILD.
+💜 Project Credits
 
-Created & Maintained by "@both18007-eng" (https://github.com/both18007-eng)
+<div align="center">Created & Maintained by
 
-<img src="https://img.shields.io/badge/BUILT%20FOR-THE%20ANDROID%20COMMUNITY-7F00FF?style=for-the-badge&logo=android&logoColor=white" /></div>
+<a href="https://github.com/both18007-eng">
+<img src="https://img.shields.io/badge/GitHub-@both18007--eng-181717?style=for-the-badge&logo=github" />
+</a><br/><br/>
+
+Built for Android enthusiasts. Powered by community knowledge.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00F5,35:3F5BFF,70:00B4D8,100:00E5FF&height=130&section=footer" width="100%" />⚡ EXPLORE. CUSTOMIZE. EXPERIMENT. BUILD.
+
+</div>
