@@ -2,7 +2,29 @@
 <img src="https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
 <img src="https://img.shields.io/badge/PROJECT-COMMUNITY%20HUB-00C6FF?style=for-the-badge&logo=github&logoColor=white" /><br/><br/>
 
-A COMPLETE KNOWLEDGE BASE FOR THE REDMI K20 PRO COMMUNITY
+📚 Explore Documentation
+
+Everything you need to understand, customize, and maintain your Redmi K20 Pro.
+
+Guide| Description
+📱 "Device Information" (docs/DEVICE-INFO.md)| Specifications, codename and device details
+🔓 "Bootloader Unlock" (docs/BOOTLOADER-UNLOCK.md)| Bootloader unlocking guide
+📦 "Stock ROM Guide" (docs/STOCK-ROM.md)| Stock firmware information and restoration
+🚀 "Custom ROMs" (docs/CUSTOM-ROMS.md)| Custom ROM options and installation resources
+🛠️ "Recovery Guide" (docs/RECOVERY-GUIDE.md)| Recovery tools and usage
+🧩 "Root Guide" (docs/ROOT-GUIDE.md)| Magisk, KernelSU and root resources
+💻 "ADB & Fastboot" (docs/ADB-FASTBOOT-GUIDE.md)| Essential commands and tools
+🧯 "Troubleshooting" (docs/TROUBLESHOOTING.md)| Common issues and possible solutions
+
+«⚠️ Important: Always verify device codename, firmware region, ROM compatibility and maintainer instructions before flashing anything.»
+
+---
+
+🎯 Project Goal
+
+Redmi K20 Pro ROM Hub aims to make Android customization easier by bringing device information, guides, tools and troubleshooting resources together in one place.
+
+Learn. Unlock. Customize. Contribute.A COMPLETE KNOWLEDGE BASE FOR THE REDMI K20 PRO COMMUNITY
 
 "Explore Guides" (#-explore-the-hub) · "ROM Directory" (#-custom-rom-universe) · "Resources" (#-quick-resources)
 
